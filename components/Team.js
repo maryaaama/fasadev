@@ -28,7 +28,7 @@ export default function Team() {
           {agency.team.map((m) => (
             <li key={m.name} className="reveal flex flex-col overflow-hidden rounded-xl border border-outline-variant bg-surface-container-low">
               <div className="relative aspect-square overflow-hidden bg-gradient-to-b from-primary-container to-surface-container-high">
-                <Image src={m.photo} alt={`${m.name} – $${agency.name}`} fill sizes="(max-width: 640px) 90vw, 300px" className="object-cover object-top" />
+                <Image src={m.photo} alt={`${m.name} – ${agency.name}`} fill sizes="(max-width: 640px) 90vw, 300px" className="object-cover object-top" />
               </div>
               <div className="flex flex-1 flex-col p-5">
                 <h3 className="text-lg font-bold text-on-surface">{m.name}</h3>

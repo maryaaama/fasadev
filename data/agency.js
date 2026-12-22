@@ -36,7 +36,7 @@ const agency = {
     {
       id: 'farhad',
       name: 'Farhad Abbasi',
-      photo: '/img/farhadabasi.webp',
+      photo: '/img/farhadabbasi.webp',
       job: 'member_farhad_job',
       bio: 'member_farhad_bio',
       skills: ['Python', 'Django', 'FastAPI', 'Docker', 'SEO', 'Google Ads'],
