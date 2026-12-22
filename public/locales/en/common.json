@@ -1,7 +1,6 @@
 {
   "site_title": "Web Design & Development Agency",
   "meta_description": "FasaDev designs and builds fast, SEO-ready websites, online stores and web applications for startups and growing businesses. Book a free discovery call.",
-
   "nav_services": "Services",
   "nav_work": "Portfolio",
   "nav_about": "About",
@@ -11,11 +10,14 @@
   "theme_dark": "Switch to dark mode",
   "cta_call": "Free Discovery Call",
   "cta_work": "View Our Work",
-
   "hero_badge": "Web Design & Development Agency",
   "hero_title": "We Design & Build Websites That Turn Visitors Into Customers",
   "hero_text": "From strategy and UX to development and growth, we partner with startups and growing businesses to launch fast, conversion-focused websites and digital products.",
-  "hero_points": ["Free 30-minute consultation", "No commitment, no sales pressure", "Reply within 1 business day"],
+  "hero_points": [
+    "Free 30-minute consultation",
+    "No commitment, no sales pressure",
+    "Reply within 1 business day"
+  ],
   "call_eyebrow": "Your free discovery call",
   "call_title": "What you get in 30 minutes",
   "call_points": [
@@ -29,7 +31,6 @@
   "stat_years": "Years of experience",
   "stat_projects": "Projects in our portfolio",
   "stat_team": "Specialists you work with directly",
-
   "services_eyebrow": "What we do",
   "services_title": "Services Built to Grow Your Business",
   "services_subtitle": "Everything you need to launch, run and scale your online presence, under one roof.",
@@ -45,18 +46,19 @@
   "svc_seo_desc": "Technical SEO, content and Google Ads campaigns that bring qualified traffic and leads.",
   "svc_care_title": "Maintenance & Support",
   "svc_care_desc": "Updates, backups, security monitoring and speed optimization, so you can focus on your business.",
-
   "work_eyebrow": "Portfolio",
   "work_title": "Selected Work",
-  "work_subtitle": "Real websites and platforms our team designed, built or optimized.",
+  "work_subtitle": "Websites, platforms and products our team designed, built or optimized.",
   "View project": "View project",
   "Show more": "Show more",
   "Show less": "Show less",
-  "role_product": "Our own product",
-  "role_full": "Design, development & SEO",
-  "role_team": "Built with the FasaGostar team",
-  "role_seo": "SEO",
-
+  "work_full": "Design, development & SEO",
+  "work_wp": "Design & WordPress development",
+  "work_dev": "Design & development",
+  "work_seo": "SEO",
+  "work_product": "Idea, design & development",
+  "work_team": "Development with the FasaGostar team",
+  "work_ui": "Front-end development in a team",
   "proj_fasagostar": "FasaGostar Website",
   "fasagostarDescription": "Website of a web and app design company, with portfolio, services, design process, blog and a client login portal.",
   "proj_rasad": "Rasad – Lead-Generation Platform",
@@ -81,7 +83,20 @@
   "pjliftDescription": "Technical and on-page SEO, content optimization and Rank Math setup for a maker of stair lifts and hydraulic lifts.",
   "proj_niroucable": "Niroo Cable (NCP)",
   "niroucableDescription": "Technical and on-page SEO and content optimization for a maker of high-voltage electrical products.",
-
+  "proj_reserveyar": "ReserveYar – Booking Plugin",
+  "reserveyarDescription": "A WordPress appointment booking plugin sold on the Zhaket marketplace. Customers choose a provider, service, date and time, pay online and get SMS notifications.",
+  "proj_parmis": "Parmis Perfume Store",
+  "parmisDescription": "An online perfume store with a luxurious dark design. The front end runs on Next.js, with WordPress as a headless CMS, so the shop stays fast and easy to manage.",
+  "proj_bazaryab": "Bazaryab – Lead Management",
+  "bazaryabDescription": "A multi-user platform for sales teams. An n8n workflow collects listings and the team follows up on each lead in a shared dashboard. Live demo login: demo / demo1234.",
+  "proj_dentalclinic": "Dental Clinic Booking Website",
+  "dentalclinicDescription": "A dental clinic website where patients pick a doctor, service and time and confirm with online payment, powered by our ReserveYar plugin.",
+  "proj_neginghoti": "Negin Ghoti Ariana",
+  "neginghotiDescription": "Corporate website for an industrial metal-can manufacturer, presenting its products, production capabilities and client brands to B2B customers.",
+  "proj_zamalaser": "ZamaLaser Clinic",
+  "zamalaserDescription": "Website for a laser clinic with online appointment booking, online payment and SMS notifications. Images and banners designed in-house.",
+  "proj_karjoo": "Karjoo+ HR Studio",
+  "karjooDescription": "Responsive landing page for a human resources studio that connects employers and job seekers, built from the team's Figma design.",
   "about_eyebrow": "About us",
   "about_title": "A Small Team With Big Attention to Detail",
   "about_text": "We're a boutique digital agency. When you work with us, you work directly with the people who build your site: no account managers, no hand-offs. We combine design, development and marketing to build websites that look great and actually grow your business.",
@@ -90,14 +105,17 @@
   "member_farhad_job": "Backend Developer & SEO Specialist",
   "member_maryam_bio": "Builds modern websites with Next.js and React, and WordPress sites and online stores.",
   "member_farhad_bio": "Builds platforms, APIs and business systems, and gets websites found on Google. 7 years of experience.",
-
   "book_eyebrow": "Discovery session",
   "book_title": "Book Your Free Discovery Call",
   "book_text": "Tell us a little about your business and project. We'll review it before the call so we can give you real, specific advice, not a generic sales pitch.",
   "steps_title": "How it works",
-  "steps": ["Fill out the short form", "We review your goals and website", "30-minute video call with our team", "Clear proposal, timeline and quote"],
+  "steps": [
+    "Fill out the short form",
+    "We review your goals and website",
+    "30-minute video call with our team",
+    "Clear proposal, timeline and quote"
+  ],
   "prefer_email": "Prefer email?",
-
   "form": {
     "about_you": "About you",
     "first_name": "First name",
@@ -109,17 +127,50 @@
     "company": "Company name",
     "website": "Company website",
     "company_size": "Company size",
-    "company_sizes": ["Just me", "2 – 10", "11 – 50", "51 – 200", "201 – 1,000", "1,000+"],
+    "company_sizes": [
+      "Just me",
+      "2 – 10",
+      "11 – 50",
+      "51 – 200",
+      "201 – 1,000",
+      "1,000+"
+    ],
     "project_group": "Your project",
     "services": "What can we help you with?",
-    "services_options": ["Website Design & Development", "E-commerce Store", "UI/UX Design", "Branding & Identity", "SEO & Content Marketing", "Paid Ads (PPC)", "Custom Web Application", "Maintenance & Support"],
+    "services_options": [
+      "Website Design & Development",
+      "E-commerce Store",
+      "UI/UX Design",
+      "Branding & Identity",
+      "SEO & Content Marketing",
+      "Paid Ads (PPC)",
+      "Custom Web Application",
+      "Maintenance & Support"
+    ],
     "services_error": "Please choose at least one service.",
     "budget": "Estimated budget (USD)",
-    "budgets": ["Under $5,000", "$5,000 – $10,000", "$10,000 – $25,000", "$25,000 – $50,000", "$50,000+", "Not sure yet"],
+    "budgets": [
+      "Under $5,000",
+      "$5,000 – $10,000",
+      "$10,000 – $25,000",
+      "$25,000 – $50,000",
+      "$50,000+",
+      "Not sure yet"
+    ],
     "timeline": "Desired timeline",
-    "timelines": ["ASAP", "Within 1 month", "1 – 3 months", "3 – 6 months", "Just exploring"],
+    "timelines": [
+      "ASAP",
+      "Within 1 month",
+      "1 – 3 months",
+      "3 – 6 months",
+      "Just exploring"
+    ],
     "contact_method": "Preferred contact method",
-    "contact_methods": ["Video call (Zoom / Google Meet)", "Phone call", "Email"],
+    "contact_methods": [
+      "Video call (Zoom / Google Meet)",
+      "Phone call",
+      "Email"
+    ],
     "message": "Tell us about your project, goals and challenges",
     "timezone": "Time zone",
     "select": "Select…",
@@ -131,10 +182,8 @@
     "opened": "Your message is ready in the app that just opened. Press send there to finish. Nothing opened? Write to us at",
     "subject": "Discovery call request"
   },
-
   "final_title": "Ready to Grow Your Business Online?",
   "final_text": "Book a free, no-obligation discovery call and get a clear plan for your next website.",
-
   "footer_tagline": "We help startups and growing businesses launch fast, beautiful websites and digital products that convert.",
   "footer_nav": "Quick links",
   "footer_contact": "Get in touch",

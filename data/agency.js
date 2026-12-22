@@ -19,6 +19,7 @@ const agency = {
   // job و bio کلید ترجمه‌اند (public/locales).
   team: [
     {
+      id: 'maryam',
       name: 'Maryam Alipour',
       photo: '/img/mar.webp',
       job: 'member_maryam_job',
@@ -33,6 +34,7 @@ const agency = {
       },
     },
     {
+      id: 'farhad',
       name: 'Farhad Abbasi',
       photo: '/img/farhadabasi.webp',
       job: 'member_farhad_job',

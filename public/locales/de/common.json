@@ -1,7 +1,6 @@
 {
   "site_title": "Agentur für Webdesign & Webentwicklung",
   "meta_description": "FasaDev gestaltet und entwickelt schnelle, SEO-optimierte Websites, Onlineshops und Webanwendungen für Start-ups und wachsende Unternehmen.",
-
   "nav_services": "Leistungen",
   "nav_work": "Portfolio",
   "nav_about": "Über uns",
@@ -11,11 +10,14 @@
   "theme_dark": "Dunkles Design aktivieren",
   "cta_call": "Kostenloses Erstgespräch",
   "cta_work": "Projekte ansehen",
-
   "hero_badge": "Agentur für Webdesign & Webentwicklung",
   "hero_title": "Wir entwickeln Websites, die Besucher zu Kunden machen",
   "hero_text": "Von Strategie und UX bis zu Entwicklung und Wachstum: Wir bringen gemeinsam mit Start-ups und wachsenden Unternehmen schnelle Websites und digitale Produkte an den Start, die Ergebnisse liefern.",
-  "hero_points": ["Kostenlose Beratung, 30 Minuten", "Unverbindlich und ohne Verkaufsdruck", "Antwort innerhalb eines Werktags"],
+  "hero_points": [
+    "Kostenlose Beratung, 30 Minuten",
+    "Unverbindlich und ohne Verkaufsdruck",
+    "Antwort innerhalb eines Werktags"
+  ],
   "call_eyebrow": "Ihr kostenloses Erstgespräch",
   "call_title": "Das bekommen Sie in 30 Minuten",
   "call_points": [
@@ -29,7 +31,6 @@
   "stat_years": "Jahre Erfahrung",
   "stat_projects": "Projekte im Portfolio",
   "stat_team": "Fachleute, direkt für Sie da",
-
   "services_eyebrow": "Was wir tun",
   "services_title": "Leistungen, die Ihr Unternehmen voranbringen",
   "services_subtitle": "Alles, was Sie für Start, Betrieb und Ausbau Ihres Onlineauftritts brauchen, aus einer Hand.",
@@ -45,18 +46,19 @@
   "svc_seo_desc": "Technisches SEO, Inhalte und Google-Ads-Kampagnen, die qualifizierte Besucher und Anfragen bringen.",
   "svc_care_title": "Wartung & Support",
   "svc_care_desc": "Updates, Backups, Sicherheitsüberwachung und Ladezeitoptimierung, damit Sie sich auf Ihr Geschäft konzentrieren können.",
-
   "work_eyebrow": "Portfolio",
   "work_title": "Ausgewählte Projekte",
-  "work_subtitle": "Echte Websites und Plattformen, die unser Team gestaltet, entwickelt oder optimiert hat.",
+  "work_subtitle": "Websites, Plattformen und Produkte, die unser Team gestaltet, entwickelt oder optimiert hat.",
   "View project": "Projekt ansehen",
   "Show more": "Mehr anzeigen",
   "Show less": "Weniger anzeigen",
-  "role_product": "Unser eigenes Produkt",
-  "role_full": "Design, Entwicklung & SEO",
-  "role_team": "Im Team mit FasaGostar",
-  "role_seo": "SEO",
-
+  "work_full": "Design, Entwicklung & SEO",
+  "work_wp": "Design & WordPress-Entwicklung",
+  "work_dev": "Design & Entwicklung",
+  "work_seo": "SEO",
+  "work_product": "Idee, Design & Entwicklung",
+  "work_team": "Entwicklung im Team mit FasaGostar",
+  "work_ui": "Frontend-Entwicklung im Team",
   "proj_fasagostar": "FasaGostar Website",
   "fasagostarDescription": "Website eines Unternehmens für Web- und App-Design mit Portfolio, Leistungen, Designprozess, Blog und Kundenportal.",
   "proj_rasad": "Rasad – Plattform zur Leadgenerierung",
@@ -81,7 +83,20 @@
   "pjliftDescription": "Technisches und On-Page-SEO, Inhaltsoptimierung und Einrichtung von Rank Math für einen Hersteller von Treppenliften und Hydraulikaufzügen.",
   "proj_niroucable": "Niroo Cable (NCP)",
   "niroucableDescription": "Technisches und On-Page-SEO sowie Inhaltsoptimierung für einen Hersteller von Hochspannungsprodukten.",
-
+  "proj_reserveyar": "ReserveYar – Buchungs-Plugin",
+  "reserveyarDescription": "Ein WordPress-Plugin für Terminbuchungen, erhältlich auf dem Marktplatz Zhaket. Kunden wählen Anbieter, Leistung, Datum und Uhrzeit, zahlen online und erhalten SMS-Benachrichtigungen.",
+  "proj_parmis": "Parmis Parfümshop",
+  "parmisDescription": "Ein Onlineshop für Parfüm im edlen dunklen Design. Das Frontend läuft mit Next.js, WordPress dient als Headless CMS. So bleibt der Shop schnell und einfach zu pflegen.",
+  "proj_bazaryab": "Bazaryab – Lead-Management",
+  "bazaryabDescription": "Eine Plattform für Vertriebsteams mit mehreren Benutzern. Ein n8n-Workflow sammelt Anzeigen, und das Team bearbeitet jeden Lead in einem gemeinsamen Dashboard. Demo-Zugang: demo / demo1234.",
+  "proj_dentalclinic": "Zahnklinik mit Online-Buchung",
+  "dentalclinicDescription": "Website einer Zahnklinik: Patienten wählen Arzt, Leistung und Termin und bestätigen mit Onlinezahlung. Die Buchung läuft über unser Plugin ReserveYar.",
+  "proj_neginghoti": "Negin Ghoti Ariana",
+  "neginghotiDescription": "Unternehmenswebsite für einen Hersteller von Metalldosen, die Produkte, Fertigung und Kundenmarken für B2B-Kunden präsentiert.",
+  "proj_zamalaser": "ZamaLaser Klinik",
+  "zamalaserDescription": "Website für eine Laserklinik mit Online-Terminbuchung, Onlinezahlung und SMS-Benachrichtigungen. Bilder und Banner haben wir selbst gestaltet.",
+  "proj_karjoo": "Karjoo+ HR-Studio",
+  "karjooDescription": "Responsive Landingpage für ein HR-Studio, das Arbeitgeber und Bewerber zusammenbringt, umgesetzt nach dem Figma-Design des Teams.",
   "about_eyebrow": "Über uns",
   "about_title": "Ein kleines Team mit großem Blick fürs Detail",
   "about_text": "Wir sind eine kleine, spezialisierte Digitalagentur. Bei uns arbeiten Sie direkt mit den Menschen zusammen, die Ihre Website bauen, ohne Account-Manager und ohne Umwege. Wir verbinden Design, Entwicklung und Marketing zu Websites, die gut aussehen und Ihr Unternehmen wirklich wachsen lassen.",
@@ -90,14 +105,17 @@
   "member_farhad_job": "Backend-Entwicklung & SEO",
   "member_maryam_bio": "Entwickelt moderne Websites mit Next.js und React sowie WordPress-Websites und Onlineshops.",
   "member_farhad_bio": "Baut Plattformen, APIs und Unternehmenssoftware und bringt Websites bei Google nach vorn. 7 Jahre Erfahrung.",
-
   "book_eyebrow": "Erstgespräch",
   "book_title": "Kostenloses Erstgespräch buchen",
   "book_text": "Erzählen Sie uns kurz von Ihrem Unternehmen und Ihrem Projekt. Wir sehen uns alles vor dem Gespräch an, damit Sie konkrete Ratschläge bekommen und kein allgemeines Verkaufsgespräch.",
   "steps_title": "So läuft es ab",
-  "steps": ["Kurzes Formular ausfüllen", "Wir prüfen Ihre Ziele und Ihre Website", "30-minütiges Videogespräch mit unserem Team", "Klares Angebot mit Zeitplan und Preis"],
+  "steps": [
+    "Kurzes Formular ausfüllen",
+    "Wir prüfen Ihre Ziele und Ihre Website",
+    "30-minütiges Videogespräch mit unserem Team",
+    "Klares Angebot mit Zeitplan und Preis"
+  ],
   "prefer_email": "Lieber per E-Mail?",
-
   "form": {
     "about_you": "Über Sie",
     "first_name": "Vorname",
@@ -109,17 +127,50 @@
     "company": "Unternehmensname",
     "website": "Website des Unternehmens",
     "company_size": "Unternehmensgröße",
-    "company_sizes": ["Nur ich", "2 – 10", "11 – 50", "51 – 200", "201 – 1.000", "Über 1.000"],
+    "company_sizes": [
+      "Nur ich",
+      "2 – 10",
+      "11 – 50",
+      "51 – 200",
+      "201 – 1.000",
+      "Über 1.000"
+    ],
     "project_group": "Ihr Projekt",
     "services": "Wobei können wir Ihnen helfen?",
-    "services_options": ["Webdesign & Entwicklung", "Onlineshop", "UI/UX-Design", "Branding & Identität", "SEO & Content-Marketing", "Bezahlte Anzeigen (PPC)", "Individuelle Webanwendung", "Wartung & Support"],
+    "services_options": [
+      "Webdesign & Entwicklung",
+      "Onlineshop",
+      "UI/UX-Design",
+      "Branding & Identität",
+      "SEO & Content-Marketing",
+      "Bezahlte Anzeigen (PPC)",
+      "Individuelle Webanwendung",
+      "Wartung & Support"
+    ],
     "services_error": "Bitte wählen Sie mindestens eine Leistung aus.",
     "budget": "Geplantes Budget (USD)",
-    "budgets": ["Unter 5.000 $", "5.000 – 10.000 $", "10.000 – 25.000 $", "25.000 – 50.000 $", "Über 50.000 $", "Noch nicht sicher"],
+    "budgets": [
+      "Unter 5.000 $",
+      "5.000 – 10.000 $",
+      "10.000 – 25.000 $",
+      "25.000 – 50.000 $",
+      "Über 50.000 $",
+      "Noch nicht sicher"
+    ],
     "timeline": "Gewünschter Zeitrahmen",
-    "timelines": ["So bald wie möglich", "Innerhalb eines Monats", "1 – 3 Monate", "3 – 6 Monate", "Ich informiere mich nur"],
+    "timelines": [
+      "So bald wie möglich",
+      "Innerhalb eines Monats",
+      "1 – 3 Monate",
+      "3 – 6 Monate",
+      "Ich informiere mich nur"
+    ],
     "contact_method": "Bevorzugter Kontaktweg",
-    "contact_methods": ["Videoanruf (Zoom / Google Meet)", "Telefonanruf", "E-Mail"],
+    "contact_methods": [
+      "Videoanruf (Zoom / Google Meet)",
+      "Telefonanruf",
+      "E-Mail"
+    ],
     "message": "Erzählen Sie uns von Ihrem Projekt, Ihren Zielen und Herausforderungen",
     "timezone": "Zeitzone",
     "select": "Auswählen…",
@@ -131,10 +182,8 @@
     "opened": "Ihre Nachricht steht in der gerade geöffneten App bereit. Klicken Sie dort auf Senden. Es hat sich nichts geöffnet? Schreiben Sie uns an",
     "subject": "Anfrage für ein Erstgespräch"
   },
-
   "final_title": "Bereit, online zu wachsen?",
   "final_text": "Buchen Sie ein kostenloses, unverbindliches Erstgespräch und erhalten Sie einen klaren Plan für Ihre nächste Website.",
-
   "footer_tagline": "Wir helfen Start-ups und wachsenden Unternehmen, schnelle und schöne Websites und digitale Produkte zu starten, die verkaufen.",
   "footer_nav": "Schnellzugriff",
   "footer_contact": "Kontakt aufnehmen",

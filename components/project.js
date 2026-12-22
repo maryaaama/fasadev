@@ -1,19 +1,12 @@
 import React, { useState } from "react";
 import Image from 'next/image';
 import { useTranslation } from 'next-i18next';
-import { ArrowUpRightIcon, TagIcon } from '@heroicons/react/24/outline';
-
-// Colour of the scope label on each card (see `role` in data/db.js).
-const ROLE_STYLES = {
-  role_product: 'bg-tertiary-container text-on-tertiary-container',
-  role_full: 'bg-brand',
-  role_team: 'bg-surface-container-highest text-on-surface',
-  role_seo: 'bg-emerald-100 text-emerald-900 dark:bg-emerald-900/50 dark:text-emerald-100',
-};
+import { ArrowUpRightIcon } from '@heroicons/react/24/outline';
+import agency from '../data/agency';
 
 // Project card: Material 3 elevated card with a shimmer border on hover
 // (see .shimmer-card in styles/globals.css).
-const Project = ({ name, href, imageSrc, description, role, tags = [], priority = false }) => {
+const Project = ({ name, href, imageSrc, description, wide = false, credits = [], tags = [], priority = false }) => {
   const { t } = useTranslation("common");
   const descriptionKey = typeof description === 'string' ? description : description?.key || '';
   const text = t(descriptionKey);
@@ -33,11 +26,13 @@ const Project = ({ name, href, imageSrc, description, role, tags = [], priority 
         tabIndex={-1}
         aria-hidden="true"
       >
+        {/* landscape screenshots are shown whole, over a blurred copy of themselves */}
+        {wide && <Image src={imageSrc} alt="" fill sizes="100px" className="scale-125 object-cover opacity-60 blur-2xl" />}
         <Image
           src={imageSrc}
           alt={t(name)}
           fill
-          className="object-cover object-top transition-transform duration-700 ease-emphasized group-hover:scale-[1.05]"
+          className={`${wide ? 'object-contain' : 'object-cover object-top'} transition-transform duration-700 ease-emphasized group-hover:scale-[1.05]`}
           sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 380px"
           priority={priority}
         />
@@ -45,12 +40,6 @@ const Project = ({ name, href, imageSrc, description, role, tags = [], priority 
       </a>
 
       <div className="flex flex-1 flex-col p-5 pt-4">
-        {role && (
-          <p className={`mb-3 inline-flex items-center gap-1.5 self-start rounded-full px-3 py-1 text-xs font-bold ${ROLE_STYLES[role] || ROLE_STYLES.role_team}`}>
-            <TagIcon className="h-3.5 w-3.5" />
-            {t(role)}
-          </p>
-        )}
         {tags.length > 0 && (
           <ul className="mb-3 flex flex-wrap gap-1.5" dir="ltr" aria-label="Technologies">
             {tags.map((tag) => (
@@ -82,6 +71,20 @@ const Project = ({ name, href, imageSrc, description, role, tags = [], priority 
         )}
 
         <div className="min-h-5 flex-1" />
+        <ul className="mb-4 space-y-2.5">
+          {credits.map(({ who, work }) => {
+            const person = agency.team.find((m) => m.id === who);
+            return (
+              <li key={who} className="flex items-center gap-2.5">
+                <Image src={person.photo} alt="" width={36} height={36} className="h-9 w-9 shrink-0 rounded-full bg-primary-container object-cover object-top" />
+                <span className="min-w-0 text-xs leading-snug text-on-surface-variant">
+                  <span className="block text-sm font-semibold text-on-surface">{person.name}</span>
+                  {t(work)}
+                </span>
+              </li>
+            );
+          })}
+        </ul>
         <div className="flex items-center justify-between gap-3 border-t border-outline-variant/60 pt-4">
           <span className="truncate text-xs text-on-surface-variant" dir="ltr">{host}</span>
           <a
