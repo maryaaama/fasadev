@@ -11,7 +11,7 @@ const db = {
       href: 'https://cartonroyal.ir/',
       imageSrc: '/img/projects/carton-royal-woocommerce-packaging-store-fasadev.jpg',
       description: 'cartonroyalDescription',
-      credits: [{ who: 'maryam', work: 'work_wp' }, { who: 'farhad', work: 'work_seo' }],
+      credits: [{ who: 'maryam', work: 'work_wp' }, { who: 'farhad', work: 'work_seo_banner' }],
       tags: ['WooCommerce', 'Elementor', 'E-commerce'],
     },
     {
@@ -29,7 +29,7 @@ const db = {
       href: 'https://airaco.ir/',
       imageSrc: '/img/projects/aira-industrial-refrigeration-wordpress-website-fasadev.jpg',
       description: 'airaDescription',
-      credits: [{ who: 'maryam', work: 'work_wp' }, { who: 'farhad', work: 'work_seo' }],
+      credits: [{ who: 'maryam', work: 'work_wp' }, { who: 'farhad', work: 'work_seo_banner' }],
       tags: ['WordPress', 'Elementor', 'Corporate'],
     },
     {
@@ -65,7 +65,7 @@ const db = {
       href: 'https://roshigahoney.com/',
       imageSrc: '/img/projects/roshiga-honey-woocommerce-store-fasadev.jpg',
       description: 'roshigaDescription',
-      credits: [{ who: 'maryam', work: 'work_wp' }, { who: 'farhad', work: 'work_seo' }],
+      credits: [{ who: 'maryam', work: 'work_wp' }, { who: 'farhad', work: 'work_seo_banner' }],
       tags: ['WooCommerce', 'Elementor', 'E-commerce'],
     },
     {
@@ -119,7 +119,7 @@ const db = {
       href: 'https://neginghoti.ir',
       imageSrc: '/img/projects/negin-ghoti-metal-packaging-corporate-website-fasadev.jpg',
       description: 'neginghotiDescription',
-      credits: [{ who: 'maryam', work: 'work_wp' }],
+      credits: [{ who: 'maryam', work: 'work_wp' }, { who: 'farhad', work: 'work_banner' }],
       tags: ['WordPress', 'Corporate', 'B2B'],
     },
     {
